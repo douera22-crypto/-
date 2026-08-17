@@ -1,0 +1,7 @@
+{
+  "name": "المدير",
+  "description": "تطبيق متكامل لإدارة المهام، الأهداف، الميزانية، الديون، والمشاريع مع مستشار ذكي فائق التفكير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
